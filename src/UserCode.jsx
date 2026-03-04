@@ -3,8 +3,8 @@ import React, { useState } from 'react'
 export const UserCode = () => {
     const[img,setImg] = useState('');
     const[loading, setLoading] = useState(false);
-    const[qrData, setQrData]=useState('Rocky');
-    const[qrSize, setQrSize] = useState('150')
+    const[qrData, setQrData]=useState('');
+    const[qrSize, setQrSize] = useState('')
 
     async function generateQR() {
         setLoading(true);
